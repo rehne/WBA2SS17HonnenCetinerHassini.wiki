@@ -1,7 +1,16 @@
 # Analyse ausgewählter Web-Services
 
-## Datenhaltung
+## Karten
 
+### OpenLayers API
+
+**Ziel:** individuelle Karte mit Markierung vorhandener auszuleihende Gegenstände
+
+**Bereitstellung folgender Daten:** dynamische Karte mit Einträgen der zu leihenden Gegenstände am jeweiligen Ort.
+
+**Bereitstellung folgender Funktionen:** Gegenstände in meiner Nähe; Nach Angabe des Ortes, Landes o.Ä.: Welche Gegenstände sind verfügbar. User können den Eintrag auf der Karte anklicken und sich dann eintragen, um anzufragen, den Gegenstand auszuleihen.
+
+**Zugrundeliegendes Datenmodell:** Schemata für JSON dokumentiert in: http://openlayers.org/en/latest/apidoc/
 
 ## Kalender
 
