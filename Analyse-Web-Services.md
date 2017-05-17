@@ -1,5 +1,19 @@
 # Analyse ausgewählter Web-Services
 
+
+##Datenverwaltung
+
+### MongoDB
+ 
+**Ziel:** Speicherung und Verteilung von Daten
+
+**Bereitstellung folgender Daten:** Eigene Datenmengen 
+
+**Bereitgestellte Funktionen:** Generelle Datenverwaltung ,Objekte hinzufügen/anzeigen/verschieben/löschen), Erweiterte Sicherheit (z.B. Kerberos Unterstützung), Speicherung großer Dateien mit GridFS
+ 
+**Zugrundeliegendes Datenmodell:** NoSQL
+
+
 ## Karten
 
 ### OpenLayers API
