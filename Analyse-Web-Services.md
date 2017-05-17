@@ -2,7 +2,7 @@
 
 ## Datenhaltung
 
-##30 Boxes API
+## 30 Boxes API
 
 **Ziel:** individueller Kalender für jeden Gegenstand
 
