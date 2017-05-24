@@ -13,6 +13,5 @@
 | DELETE | /profile/edit | Benutzerprofil löschen |
 | GET | /profile/manage | Verwaltung von Offers |
 | PUT |  |  |
----
+
 ..in Progress
-......
