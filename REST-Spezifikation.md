@@ -16,5 +16,6 @@
 | POST | /create | Erstelle neue Offer mit eingegebenen Daten |
 | GET | /offers | Zeige Liste aller Offers |
 | GET | /offers/{offerID} | Zeige eine bestimmte Offer an |
-| PUT | /offers/{offerID} | Bearbeite eine Offer wenn man der Owner dieser Offer ist |
+| PUT | /offers/{offerID} | Owner: Bearbeite eine Offer wenn man der Owner dieser Offer ist & Bestätige Anfrage.
+Andere User: Request an Offer stellen |
 | DELETE | /offers/{offerID} | Lösche eine Offer wenn man der Owner dieser Offer ist |
