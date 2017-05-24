@@ -1,4 +1,4 @@
-| Verb | URI | Use |
+| Verb | Ressource | Use |
 | ----- | ----- | ----- |
 | GET | / | Wenn nicht eingeloggt > Zeige Startseite mit Möglichkeit zum Login oder Registrieren |
 | GET | /register | Registrierungsform anzeigen |
