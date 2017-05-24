@@ -1,5 +1,5 @@
-| Verb | Ressource | Use |
-| ----- | ----- | ----- |
+| Ressource | Methode | Semantik | Content-Type(req) | Content-Type(res) |
+| ----- | ----- | ----- | ----- | ----- |
 | GET | / | Wenn nicht eingeloggt > Zeige Startseite mit Möglichkeit zum Login oder Registrieren |
 | GET | /register | Registrierungsform anzeigen |
 | POST | /register | Sende Registrierungsformular und legen neuen Benutzer an |
