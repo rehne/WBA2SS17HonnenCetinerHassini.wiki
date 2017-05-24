@@ -11,7 +11,10 @@
 | GET | /profile/edit | Form zum Bearbeiten des Profils des eingeloggten Benutzers anzeigen |
 | PUT | /profile/edit | neue Daten im Profil speichern |
 | DELETE | /profile/edit | Benutzerprofil löschen |
-| GET | /profile/manage | Verwaltung von Offers |
-| PUT |  |  |
-
-..in Progress
+| GET | /profile/offers | Übersicht von eigenen Offers |
+| GET | /create | Zeige Formular für eine neue Offer an |
+| POST | /create | Erstelle neue Offer mit eingegebenen Daten |
+| GET | /offers | Zeige Liste aller Offers |
+| GET | /offers/{offerID} | Zeige eine bestimmte Offer an |
+| PUT | /offers/{offerID} | Bearbeite eine Offer wenn man der Owner dieser Offer ist |
+| DELETE | /offers/{offerID} | Lösche eine Offer wenn man der Owner dieser Offer ist |
