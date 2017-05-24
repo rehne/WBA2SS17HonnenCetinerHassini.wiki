@@ -8,6 +8,7 @@
 | GET | /dashboard | Zeige Dashboard mit Offers an |
 | GET | /logout | Benutzer ausloggen |
 | GET | /profile | Profil des eingeloggten Benutzers anzeigen |
+| GET | /profile/{profileID} | Profil eines anderen Benutzers anzeigen |
 | GET | /profile/edit | Form zum Bearbeiten des Profils des eingeloggten Benutzers anzeigen |
 | PUT | /profile/edit | neue Daten im Profil speichern |
 | DELETE | /profile/edit | Benutzerprofil löschen |
