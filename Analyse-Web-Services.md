@@ -17,11 +17,11 @@
 
 ### OpenLayers API
 
-**Ziel:** individuelle Karte mit Markierung vorhandener auszuleihende Gegenstände
+**Ziel:** Dynamische Karten in jede beliebige Webseite einzubetten.
 
-**Bereitstellung folgender Daten:** dynamische Karte mit Einträgen der zu leihenden Gegenstände am jeweiligen Ort.
+**Bereitstellung folgender Daten:** Umfangreiches Set von Mapping-Werkzeugen und Widgets
 
-**Bereitstellung folgender Funktionen:** Gegenstände in meiner Nähe; Nach Angabe des Ortes, Landes o.Ä.: Welche Gegenstände sind verfügbar. User können den Eintrag auf der Karte anklicken und sich dann eintragen, um anzufragen, den Gegenstand auszuleihen.
+**Bereitstellung folgender Funktionen:** Heatmaps, Übersichtskarte, Zoomfunktion, Rotation, Styling von Objekten jeglicher Art, Erzeugung von Markern und Tooltips, Ereignisse
 
 **Zugrundeliegendes Datenmodell:** Schemata für JSON dokumentiert in: http://openlayers.org/en/latest/apidoc/
 
