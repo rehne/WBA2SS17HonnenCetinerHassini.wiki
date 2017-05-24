@@ -10,6 +10,8 @@
 
 **Bereitstellung folgender Funktionen:** Bereitstellung von Virtuellen Servern und Datenbanken zur Informationsspeicherung, mit S3 einen Filehosting-Dienst, der beliebig große Datenmengen speichern kann, ein Content Delivery Network das Inhalte aus anderen AWS Diensten global verteilt bereitstellen kann um die Zugriffszeit zu reduzieren. Ausserdem eine PaaS (Elastic Beanstalk) eine Cloud Computer Plattform, mit AWS einen Verzeichnisdienst zur Verwaltung von Benutzern und Ressourcen in einer Organisation und mehrere Webservices die zur Verwaltung des Kernangebotes von AWS dienen.
 
+**Zugrundeliegendes Datenmodell:** https://aws.amazon.com/de/documentation/
+
 
 ## Karten
 
