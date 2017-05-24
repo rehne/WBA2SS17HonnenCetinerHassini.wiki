@@ -1,17 +1,14 @@
 # Analyse ausgewählter Web-Services
 
 
-## Datenverwaltung
 
-### MongoDB
- 
-**Ziel:** Speicherung und Verteilung von Daten
+### Amazon Web Services
 
-**Bereitstellung folgender Daten:** Eigene Datenmengen 
+**Ziel:** Bereitstellung von Speicherplatz, Rechenleistung und Anwendungssoftware als Dienstleistung über das Internet 
 
-**Bereitgestellte Funktionen:** Generelle Datenverwaltung ,Objekte hinzufügen/anzeigen/verschieben/löschen), Erweiterte Sicherheit (z.B. Kerberos Unterstützung), Speicherung großer Dateien mit GridFS
- 
-**Zugrundeliegendes Datenmodell:** NoSQL
+**Bereitstellung folgender Daten:** Virtuelle Server, Filehost-Dienst zur Datenspeicherung, Content Delivery Network, Virtuelle Datenbanken, Platform as a Service(PaaS), Verzeichnisdienst, Verwaltung des Kernangebots
+
+**Bereitstellung folgender Funktionen:** Bereitstellung von Virtuellen Servern und Datenbanken zur Informationsspeicherung, mit S3 einen Filehosting-Dienst, der beliebig große Datenmengen speichern kann, ein Content Delivery Network das Inhalte aus anderen AWS Diensten global verteilt bereitstellen kann um die Zugriffszeit zu reduzieren. Ausserdem eine PaaS (Elastic Beanstalk) eine Cloud Computer Plattform, mit AWS einen Verzeichnisdienst zur Verwaltung von Benutzern und Ressourcen in einer Organisation und mehrere Webservices die zur Verwaltung des Kernangebotes von AWS dienen.
 
 
 ## Karten
@@ -25,17 +22,5 @@
 **Bereitstellung folgender Funktionen:** Gegenstände in meiner Nähe; Nach Angabe des Ortes, Landes o.Ä.: Welche Gegenstände sind verfügbar. User können den Eintrag auf der Karte anklicken und sich dann eintragen, um anzufragen, den Gegenstand auszuleihen.
 
 **Zugrundeliegendes Datenmodell:** Schemata für JSON dokumentiert in: http://openlayers.org/en/latest/apidoc/
-
-## Kalender
-
-### 30 Boxes API
-
-**Ziel:** individueller Kalender für jeden Gegenstand
-
-**Bereitstellung folgender Daten:** aller Einträge verschiedene User über ein Gegenstand
-
-**Bereitgestellte Funktionen:** Verleih-Zeitraum-Planer; zeigt an welchen Tagen der Gegenstand verliehen bzw. zu Verfügung steht; User können sich in freien Tagen eintragen und den Gegenstand so reservieren bzw ausleihen; Individuell für jeden Gegenstand
-
-**Zugrundeliegendes Datenmodell:** Schemata für XML jeweils dokumentiert (http://30boxes.com/api)
 
 
