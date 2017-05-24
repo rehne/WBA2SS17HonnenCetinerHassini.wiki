@@ -1,6 +1,6 @@
 | Methode | Ressource | Semantik | Content-Type(res) | Content-Type(req) |
 | ----- | ----- | ----- | ----- | ----- |
-| GET | / | Wenn nicht eingeloggt > Zeige Startseite mit Möglichkeit zum Login oder Registrieren |  |  |
+| GET | / | Wenn nicht eingeloggt > Zeige Startseite mit Möglichkeit zum Login oder Registrieren | application/json |  |
 | GET | /register | Registrierungsform anzeigen | text/html |  |
 | POST | /register | Sende Registrierungsformular und legen neuen Benutzer an |  | application/json |
 | GET | /login | Loginform anzeigen | text/html |  |
@@ -8,7 +8,7 @@
 | GET | /dashboard | Zeige Dashboard mit Offers an | application/json |  |
 | GET | /logout | Benutzer ausloggen |  |  |
 | GET | /profile | Profil des eingeloggten Benutzers anzeigen | application/json |  |
-| GET | /profile/{profileID} | Profil eines anderen Benutzers anzeigen |  |  |
+| GET | /profile/{profileID} | Profil eines anderen Benutzers anzeigen | application/json |  |
 | GET | /profile/edit | Form zum Bearbeiten des Profils des eingeloggten Benutzers anzeigen | text/html |  |
 | PUT | /profile/edit | neue Daten im Profil speichern |  | application/json |
 | DELETE | /profile/edit | Benutzerprofil löschen |  | application/json |
