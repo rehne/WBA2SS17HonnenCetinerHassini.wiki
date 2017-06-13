@@ -3,8 +3,8 @@
 | GET | /user/{userID} | Profil eines anderen Benutzers anzeigen | application/json |  |  |
 | PUT | /user/{userID} | neue Daten im Profil speichern |  | application/json | 200 OK |
 | DELETE | /user/{userID} | Benutzerprofil löschen |  | application/json |  |
-| POST| /user | Neues Benutzerprofil erstellen|  | application/json | 200 OK |
-| POST| /offers | Erstelle neue Offer mit eingegebenen Daten |  | application/json | 200 OK |
+| POST| /user | Neues Benutzerprofil erstellen|  | application/json | 201 CREATED |
+| POST| /offers | Erstelle neue Offer mit eingegebenen Daten |  | application/json | 201 CREATED |
 | GET | /offers | Zeige Liste aller Offers | application/json |  |  |
 | GET | /offers/{offerID} | Zeige eine bestimmte Offer an | application/json |  |  |
 | PUT | /offers/{offerID} | Owner: Bearbeite eine Offer wenn man der Owner dieser Offer ist & Bestätige Anfrage. Andere User: Request an Offer stellen |  | application/json | 200 OK |
