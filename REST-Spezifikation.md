@@ -1,7 +1,7 @@
 | Methode | Ressource | Semantik | Content-Type(res) | Content-Type(req) | HTTP-Statuscode - erfolgreich | HTTP-Statuscode - nicht erfolgreich |
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | GET | /user/{userID} | Profil eines anderen Benutzers anzeigen | application/json |  | 200 OK | 404 Not Found |
-| GET | /user | Zeige Liste aller User | application/json |  | 200 OK |  404 not found |
+| GET | /user | Zeige Liste aller User | application/json |  | 200 OK |  404 Not Found |
 | PUT | /user/{userID} | neue Daten im Profil speichern |  | application/json | 200 OK | |
 | DELETE | /user/{userID} | Benutzerprofil löschen |  | application/json | 204 NO CONTENT | |
 | POST | /user | Neues Benutzerprofil erstellen |  | application/json | 201 CREATED | |
