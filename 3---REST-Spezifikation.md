@@ -10,4 +10,3 @@
 | GET | /offers/{offerID} | Zeige eine bestimmte Offer an | application/json, text/plain |  | 200 OK |  404 Not Found, 406 Not Acceptable |
 | PUT | /offers/{offerID} | Eine Offer bearbeiten | text/plain | application/json | 200 OK | 404 Not Found |
 | DELETE | /offers/{offerID} | Eine Offer löschen | text/plain  | | 204 NO CONTENT | 404 Not Found, 406 Not Acceptable |
-| GET | /offers?category={category} | Zeige alle Offer einer bestimmten Kategorie an | application/json, text/plain |  | 200 OK |  404 Not Found, 406 Not Acceptable |
