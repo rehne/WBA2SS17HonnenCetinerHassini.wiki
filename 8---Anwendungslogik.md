@@ -13,8 +13,6 @@ Offer-Methoden
 ### POST offers
 Um ein Offer zum Verleih anbieten zu können, muss ein User diese erstellen. Dafür dient der POST-offers-Request. Er speichert neu angelegte Offers in die Datenbank. Der User der den Offer anlegt, kriegt diesen auch in seiner eigenen Offer-Liste eingespeichert, sodass bei der Ausgabe dieses Users, seine Offer mitausgegeben werden.
 
-### GET offers/:offerID
-
 ### PUT offers/:offerID
 Der PUT-offers/:offerID-Request dienst hauptsachlich um ein Offer zu verleihen. Denn wenn ein User ein Offer ausleiht, wird dessen Verfügbarkeit auf false gesetzt und im Offer vermerkt, wer es ausgeliehen hat und an welchem Standort es sich nun befindet.
 
