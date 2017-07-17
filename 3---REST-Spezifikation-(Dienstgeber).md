@@ -12,4 +12,9 @@
 | DELETE | /offers/{offerID} | Eine Offer löschen | text/plain  | | 204 NO CONTENT | 404 Not Found|
 
 Die oben aufgelistete REST Spezifikation für den Dienstgeber erscheint uns als sinnvollste für unser Verleih-System.
-Wir beschränken uns auf 2 Ressourcen, auf die, die jeweiligen Requests ausgeführt werden.
+Alternativ zu unserer Implementierung, hätte man die Offers auch als sub-ressource von Users wählen können.
+Stattdessen beschränken wir uns auf 2 Ressourcen, auf die, die jeweiligen Requests ausgeführt werden. USERS und OFFERS.
+Wir haben uns bewusst dafür entschieden, die Offer als getrennte Ressource zu handhaben anstatt diese als Eigenschaft bzw. Unterkategorie von Users zu behandeln, damit eine sinnvolle Hypermedia Kommunikation zwischen unseren Ressourcen statt finden kann.
+Außerdem halten wir das System, durch die Nutzung von nur zwei Hauptressourcen, so einfach wie möglich. 
+
+Eine weitere Alternative wäre gewesen, Categorys als Ressource zu benutzen und die Offers in der database.json gewissen Categorys zu zuordnen. Jedoch empfanden wir es als angenehmer, die Ressourcenzahl so minimal wie möglich zu halten, und die Categorys als weitere Eigenschaft von Offers zu bestimmen.
