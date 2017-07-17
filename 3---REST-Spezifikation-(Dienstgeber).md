@@ -10,3 +10,6 @@
 | GET | /offers/{offerID} | Einzelne Offer anzeigen | application/json, text/plain |  | 200 OK |  404 Not Found|
 | PUT | /offers/{offerID} | Eine Offer bearbeiten | text/plain | application/json | 200 OK | 404 Not Found, 406 Not Acceptable |
 | DELETE | /offers/{offerID} | Eine Offer löschen | text/plain  | | 204 NO CONTENT | 404 Not Found|
+
+Die oben aufgelistete REST Spezifikation für den Dienstgeber erscheint uns als sinnvollste für unser Verleih-System.
+Wir beschränken uns auf 2 Ressourcen, auf die, die jeweiligen Requests ausgeführt werden.
