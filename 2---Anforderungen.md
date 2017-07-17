@@ -10,7 +10,7 @@
 
 ### Dienstnutzer
 
-- Der Dienstnutzer filtert Einträge aus der Datenbank, die ihm vom Dienstgeber bereitgestellt werden ( nach Kategorie und nach Standort )
+- Der Dienstnutzer filtert Einträge aus der Datenbank, die ihm vom Dienstgeber bereitgestellt werden (nach Kategorie)
 - Der Dienstnutzer gibt eine Liste von ausgeliehenen Offers eines Users aus
 - Der Dienstnutzer benutzt die GoogleMaps API, um dem Standort von Benutzer und Gegenständen und um Angebote in einem fest eingestellten Umkreis anzuzeigen
 - Der Dienstnutzer stellt die Möglichkeit zur Verfügung allgemein und in bestimmten Kategorien nach Angeboten suchen und die angezeigte Liste sortieren zu können
