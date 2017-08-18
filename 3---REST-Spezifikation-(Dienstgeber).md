@@ -16,5 +16,6 @@ Alternativ zu unserer Implementierung, hätte man die Offers auch als sub-ressou
 Stattdessen beschränken wir uns auf 2 Ressourcen, auf die, die jeweiligen Requests ausgeführt werden. USERS und OFFERS.
 Wir haben uns bewusst dafür entschieden, die Offer als getrennte Ressource zu handhaben anstatt diese als Eigenschaft bzw. Unterkategorie von Users zu behandeln, damit eine sinnvolle Hypermedia Kommunikation zwischen unseren Ressourcen statt finden kann.
 Außerdem halten wir das System, durch die Nutzung von nur zwei Hauptressourcen, so einfach wie möglich. 
+Die Wahl der HTTP Status-Codes haben wir bewusst minimal gehalten. Wir hätten natürlich auf spezifische Fälle, mit spezifischeren Status-Codes reagieren können, jedoch haben wir dies als nicht nötig angesehen.
 
 Eine weitere Alternative wäre gewesen, Categories als Ressource zu benutzen und die Offers in der database.json gewissen Categories zu zuordnen. Jedoch empfanden wir es als angenehmer, die Ressourcenzahl so minimal wie möglich zu halten, und die Categories als weitere Eigenschaft von Offers zu bestimmen. Jedoch wäre bei dieser Alternative das Zugreifen und Ausgeben von Offers die einer bestimmten Category angehören, definitiv leichter zu implementieren. 
